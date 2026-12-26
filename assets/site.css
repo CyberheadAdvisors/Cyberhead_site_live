@@ -39,6 +39,10 @@ p, li { max-width: 46em; }
 
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
 
+/* Keyboard users: first Tab shows a link past the menu */
+.skip { position: absolute; left: 8px; top: -100px; z-index: 30; background: var(--surface); color: var(--ink); border: 1px solid var(--ink); padding: 10px 16px; }
+.skip:focus { top: 8px; }
+
 /* The menu bar stays in view; the underline marks the page you're on */
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--ground); border-bottom: 1px solid var(--ink); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; padding-top: 18px; padding-bottom: 18px; }
@@ -55,7 +59,7 @@ p, li { max-width: 46em; }
   .site-header .wrap { padding-top: 10px; padding-bottom: 10px; }
   .brand img { height: 28px; }
   .js .nav-toggle { display: block; }
-  .js .nav { display: none; width: 100%; flex-direction: column; gap: 0; max-height: calc(100vh - 70px); overflow-y: auto; }
+  .js .nav { display: none; width: 100%; flex-direction: column; gap: 0; max-height: calc(100vh - 70px); max-height: calc(100dvh - 70px); overflow-y: auto; }
   .js .nav.open { display: flex; }
   .js .nav a { padding: 10px 0; border-top: 1px solid var(--line); }
 }
