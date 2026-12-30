@@ -1,0 +1,7 @@
+# Found a security problem on cyberhead.co.uk? Please tell us here.
+# We don't pay for reports. Please read the policy first.
+Contact: mailto:security@cyberhead.co.uk
+Expires: 2027-12-25T00:00:00Z
+Policy: https://cyberhead.co.uk/security-policy/
+Preferred-Languages: en
+Canonical: https://cyberhead.co.uk/.well-known/security.txt
